@@ -1,120 +1,106 @@
-<!-- Shivank Atri | GitHub Profile README --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:7C3AED&height=200&section=header&text=Shivank%20Atri&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20Enthusiast%20%7C%20Software%20Developer&descAlignY=60&descSize=16" width="100%" /><a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+with+curiosity.;Learning+by+creating.;Exploring+AI%2C+ML+%26+intelligent+systems.;Turning+ideas+into+working+projects." alt="Typing SVG" />
-</a><p>
-<a href="https://github.com/Shivanksharma084"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" /></a>
-<a href="https://www.linkedin.com/in/shivank-atri/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="https://github.com/Shivanksharma084?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-7C3AED?style=for-the-badge&logo=github" /></a>
-</p></div>---
+<div align="center">SHIVANK ATRI
 
-"01" — About Me
+AI & Machine Learning Enthusiast | Software Developer
 
-Hi! I'm Shivank Atri, a Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning at IMS Engineering College, Ghaziabad.
+Building intelligent solutions. Learning through real-world projects.
 
-I'm passionate about exploring how intelligent systems can solve real-world problems through practical software development.
+""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)" (https://github.com/Shivanksharma084)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/shivank-atri/)
 
-- Exploring Artificial Intelligence, Machine Learning & AI Agents.
-- Building projects that combine AI capabilities with software engineering.
-- Learning data science, data engineering and backend development.
-- Interested in collaborative development, hackathons and open-source contributions.
-- Believe in learning by building, experimenting and improving.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=600&lines=Exploring+AI+%26+Machine+Learning;Building+with+Python+%26+Data;Learning+AI+Agent+Development;Turning+Ideas+into+Projects" alt="Typing animation" /></div>---
 
-«"Build with curiosity. Learn by creating. Improve with every iteration."»
+👨‍💻 About Me
 
-"02" — Tech Stack
+Hey! I'm Shivank Atri, a Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning at IMS Engineering College, Ghaziabad.
 
-Languages & Development
+I'm interested in building practical applications and exploring how AI can solve real-world problems.
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,sql,git,github,vscode&theme=dark" />
-</p>AI, ML & Data
+- 🤖 Exploring Artificial Intelligence, Machine Learning and AI Agents.
+- 🐍 Working with Python, C++ and JavaScript.
+- 📊 Learning Data Science and Data Engineering.
+- ☁️ Exploring AWS and Microsoft technologies.
+- 🚀 Participating in hackathons and collaborative projects.
 
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=flat-square" />
-</p>Cloud & Learning
+«Build with curiosity. Learn by creating. Improve with every iteration.»
 
-<p>
-<img src="https://skillicons.dev/icons?i=aws&theme=dark" />
-<img src="https://img.shields.io/badge/Microsoft%20Learn-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/Google%20AI-4285F4?style=flat-square&logo=google&logoColor=white" />
-</p>"03" — Current Focus
+🛠️ Technology Stack
 
-Area| What I'm exploring
-AI & ML| Machine learning and practical AI applications
-AI Agents| Agent workflows and intelligent automation
-Data Science| Data analysis and model development
-Software Engineering| Backend development and scalable applications
+Languages
 
-"04" — Featured Projects
+"Python" (https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+"C++" (https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+"SQL" (https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-1. Brandwise
+Web & Development Tools
 
-AI-powered brand governance and compliance platform
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+AI, ML & Data
+
+"NumPy" (https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+"Pandas" (https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+"Scikit Learn" (https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+"AI Agents" (https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square)
+
+Cloud & Platforms
+
+"AWS" (https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+"Microsoft Learn" (https://img.shields.io/badge/Microsoft_Learn-258FFA?style=flat-square&logo=microsoft&logoColor=white)
+"Google AI" (https://img.shields.io/badge/Google_AI-4285F4?style=flat-square&logo=google&logoColor=white)
+
+🎯 Currently Exploring
+
+- Artificial Intelligence and Machine Learning
+- Agentic AI and intelligent automation
+- Data analysis and model development
+- Backend development and software engineering
+
+🚀 Featured Projects
+
+Brandwise
+
+AI-powered brand governance and compliance project.
 
 - Contributed to product architecture and compliance pipeline development.
-- Worked on structuring the product workflow and implementation.
-- Team contribution: Product Architect & Compliance Pipeline Lead.
+- Worked collaboratively with the project team.
 
-"AI" "Compliance" "Product Architecture"
+Role: Product Architecture & Compliance Pipeline Lead
 
-"View Repository" (https://github.com/Shivanksharma084/Brandwise-)
+""Repository" (https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)" (https://github.com/Shivanksharma084/Brandwise-)
 
-2. Alexa-Integrated StudyBuddy
+Alexa-Integrated StudyBuddy
 
-An AI-assisted study and productivity application
+An AI-assisted study and productivity application.
 
-- Python-based study application.
+- Python-based application.
 - SQLite-backed study data.
-- Voice interaction and AI integration.
-- Analytics and study-progress visualization.
+- Alexa integration and study assistance.
+- Study progress and analytics visualization.
 
-"Python" "SQLite" "AI Integration" "Chart.js"
+""Repository" (https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)" (https://github.com/Shivanksharma084/Alexa-Integrated-StudyBuddy)
 
-"View Repository" (https://github.com/Shivanksharma084/Alexa-Integrated-StudyBuddy)
+🏆 Achievements & Certifications
 
-"05" — Achievements & Learning
+- 🥇 Codex 48 — National Finalist: Team Leader, ranked 19th among 1,239 teams (Top 50).
+- 🤖 Google & Kaggle: Completed 5-Day AI Agents Intensive.
+- ☁️ AWS AI Practitioner Challenge by Udacity: Completed the learning challenge and earned the course certificate.
+- 🚀 Unstop Campus Champion: Campus community engagement.
+- 🏅 Microsoft Learn: Office Mate, DOSS, Audiofile, Local Hero and learning streak badges.
 
-🏆 Codex 48 — National Finalist
+📊 GitHub Analytics
 
-- Team Leader
-- Ranked 19th among 1,239 participating teams.
-- Selected in the Top 50 finalist teams.
-- Built a project during a 48-hour hackathon.
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Shivanksharma084&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivanksharma084&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" /><img width="90%" src="https://streak-stats.demolab.com?user=Shivanksharma084&theme=tokyonight&hide_border=true" alt="GitHub streak" /></div>🤝 Let's Connect
 
-🎓 Google & Kaggle — 5-Day AI Agents Intensive
+I'm always interested in connecting with developers, AI enthusiasts and people who enjoy building meaningful technology.
 
-- Completed the AI Agents learning program.
+<div align="center">""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)" (https://github.com/Shivanksharma084)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/shivank-atri/)
 
-☁️ AWS AI Practitioner Challenge by Udacity
-
-- Completed the learning challenge and earned the course certificate.
-
-🚀 Unstop Campus Champion
-
-- Campus ambassador and community engagement experience.
-
-🏅 Microsoft Learn
-
-- Earned learning badges, including Office Mate, DOSS, Audiofile, Local Hero and learning streak badges.
-
-"06" — Building From Zero
-
-I enjoy taking an idea, understanding the problem, exploring possible solutions and gradually turning it into a working application.
-
-For me, development isn't just about writing code. It's about understanding systems, solving problems, collaborating with people and continuously improving the result.
-
-"07" — GitHub Analytics
-
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shivanksharma084&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivanksharma084&layout=compact&theme=tokyonight&hide_border=true" /><br/><img width="70%" src="https://streak-stats.demolab.com?user=Shivanksharma084&theme=tokyonight&hide_border=true" /></div>"08" — Let's Connect
-
-I'm interested in connecting with developers, AI enthusiasts, hackathon participants and people building meaningful technology.
-
-<p align="center">
-<a href="https://github.com/Shivanksharma084">GitHub</a> •
-<a href="https://www.linkedin.com/in/shivank-atri/">LinkedIn</a>
-</p><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0B1020&height=100&section=footer" width="100%" />BUILD · LEARN · EXPLORE
+BUILD • LEARN • EXPLORE
 
 </div>
