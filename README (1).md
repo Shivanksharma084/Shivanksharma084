@@ -48,10 +48,8 @@
 <br/>
 
 - 🔐 **RAKSHAM AI Cybersecurity Hackathon (IIT Delhi / Unstop)**: AI-driven scam pattern recognition for UPI and banking fraud
-- 🗣️ **Devlop Hackathon**: Track 1, AI for Bharat & Vernacular Tech
-- 💳 **Paytm Build for Bharat 2026**: Merchant Growth AI (*VyaparPulse AI*)
 - 🛡️ **LedgerLoop (PayPal hackathon)**: payment-reliability layer with a Chaos Lab
-- 🤖 **Autonomous Agents Hackathon, Track 2**: Life Admin Agent
+- 🤖 **Autonomous Agents Hackathon, : Life Admin Agent
 - 📚 **Amazon "Build, Ship, Shape" (Alexa+)**: *StudyBuddy* MCP server
 - 🏗️ **Microsoft Agent Hackathon**, **ELEVATE 2026 (Ideakode)**, **Smart India Hackathon (SIH)**
 
