@@ -93,14 +93,11 @@ I enjoy learning by building — from AI-powered applications and data-centric m
 <summary><strong>Explore hackathon projects and participation</strong></summary>
 
 - 🔐 **RAKSHAM AI Cybersecurity Hackathon (IIT Delhi / Unstop):** AI-driven scam-pattern recognition for UPI and banking fraud.
-- 🗣️ **Devlop Hackathon:** Track 1 — AI for Bharat & Vernacular Tech.
-- 💳 **Paytm Build for Bharat 2026:** Merchant Growth AI — *VyaparPulse AI*.
 - 🛡️ **LedgerLoop (PayPal hackathon):** Payment-reliability layer with a Chaos Lab.
 - 🤖 **Autonomous Agents Hackathon:** Track 2 — Life Admin Agent.
 - 📚 **Amazon Build, Ship, Shape (Alexa+):** StudyBuddy MCP server.
 - 🏗️ **Microsoft Agent Hackathon.**
 - 💡 **ELEVATE 2026 (Ideakode).**
-- 🇮🇳 **Smart India Hackathon (SIH).**
 - 🥇 **Codex 48:** National finalist; team leader; ranked 19th among 1,239 teams (Top 50).
 
 </details>
